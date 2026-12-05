@@ -198,7 +198,8 @@ async def test_score_join_requires_id_and_reports_grade_coverage(service):
 async def test_expired_cache_refreshes_and_offline_is_unknown(service):
     await service.quizzes.list('123')
     key = ('123', None)
-    service.quizzes.cache[key] = (0, service.quizzes.cache[key][1])
+    cached_at, cached = service.quizzes.cache[key]
+    service.quizzes.cache[key] = (cached_at - service.quizzes.CACHE_SECONDS, cached)
     service.browser.status['state'] = 'login_required'
     result = await service.quizzes.list('123')
     assert not result['coverage']['complete'] and not result['quizzes']
