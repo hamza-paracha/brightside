@@ -6,10 +6,12 @@ description = "D2L Brightspace course monitor, versioned downloads, and MCP serv
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11,<3.15"
+keywords = ["brightspace", "d2l", "courselink", "mcp", "education"]
 classifiers = [
     "Environment :: Console",
     "Operating System :: MacOS :: MacOS X",
     "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -31,6 +33,7 @@ courselink = "brightside_mcp.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/hamza-paracha/brightside"
+Repository = "https://github.com/hamza-paracha/brightside"
 Documentation = "https://github.com/hamza-paracha/brightside/blob/main/docs/setup.md"
 Issues = "https://github.com/hamza-paracha/brightside/issues"
 
