@@ -6,7 +6,7 @@ Ask your AI assistant what's due, what changed, or where to find an assignment i
 
 Give your coding agent this prompt:
 
-> Set up Brightside MCP for me from https://github.com/hamza-paracha/brightside. Follow its [AGENTS.md](AGENTS.md). My school is `<school name or Brightspace URL>`. Monitor all my current courses.
+> Set up Brightside MCP for me from https://github.com/hamza-paracha/brightside. Follow its [AGENTS.md](https://github.com/hamza-paracha/brightside/blob/main/AGENTS.md). My school is `<school name or Brightspace URL>`. Monitor all my current courses.
 
 Replace the school placeholder and change the course scope if you want fewer courses. The agent must be able to run commands on your computer; a cloud-only chat bot can't open your sign-in browser. You'll sign in and complete MFA yourself.
 
@@ -36,7 +36,7 @@ Use the installer for a lasting connection: clearing uv's cache can break client
 brightside connect --client claude-desktop --client cursor
 ```
 
-Supported clients: Claude Desktop (`claude-desktop`), Claude Code (`claude-code`), Codex (`codex`), Codex-based ChatGPT desktop (`chatgpt`, not ChatGPT web), Gemini CLI (`gemini`), and Cursor (`cursor`). For other local MCP clients, use `brightside mcp-config`. See the [setup guide](docs/setup.md) for details.
+Supported clients: Claude Desktop (`claude-desktop`), Claude Code (`claude-code`), Codex (`codex`), Codex-based ChatGPT desktop (`chatgpt`, not ChatGPT web), Gemini CLI (`gemini`), and Cursor (`cursor`). For other local MCP clients, use `brightside mcp-config`. See the [setup guide](https://github.com/hamza-paracha/brightside/blob/main/docs/setup.md) for details.
 
 ## What you can ask
 
@@ -55,7 +55,7 @@ The monitor caches deadlines, announcements, and course materials, keeps earlier
 | Materials and file versions | `list_items`, `get_item`, `search_documents`, `read_document`, `list_file_versions`, `download_file`, `read_file` |
 | Submissions, quizzes, and grades | `list_submissions`, `list_quizzes`, `get_grades` |
 | Monitor and sign-in | `brightside_status`, `check_now`, `open_login` |
-| Optional [completed-work mailbox](docs/setup.md#completed-work-mailbox) | `automation_context`, `save_completed_work`, `list_completed_work`, `read_completed_work` |
+| Optional [completed-work mailbox](https://github.com/hamza-paracha/brightside/blob/main/docs/setup.md#completed-work-mailbox) | `automation_context`, `save_completed_work`, `list_completed_work`, `read_completed_work` |
 
 ## Privacy and hosting
 
@@ -66,7 +66,7 @@ By default, the monitor listens only on localhost. Its browser profile, session 
 - **Upgrades:** Brightside reuses existing CourseLink state and download folders without moving files. Run `brightside connect` with your client to replace the old MCP entry. The `courselink` command remains an alias.
 - **Override:** Set `BRIGHTSIDE_STATE_DIR` consistently for the monitor, CLI, and client. `COURSELINK_STATE_DIR` remains a fallback.
 
-To keep monitoring while your laptop is off, see [Linux server and remote access setup](docs/setup.md#optional-linux-service) and [watchdog and backups](docs/reliability.md).
+To keep monitoring while your laptop is off, see [Linux server and remote access setup](https://github.com/hamza-paracha/brightside/blob/main/docs/setup.md#optional-linux-service) and [watchdog and backups](https://github.com/hamza-paracha/brightside/blob/main/docs/reliability.md).
 
 ## Development
 
@@ -77,4 +77,4 @@ uv sync --locked
 uv run pytest -q
 ```
 
-Tests use synthetic data; no school account is needed. [MIT License](LICENSE).
+Tests use synthetic data; no school account is needed. [MIT License](https://github.com/hamza-paracha/brightside/blob/main/LICENSE).
